@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head lang="it">
+    <meta charset="UTF-8">
+    <!--Page Title-->
+    <title>Hack-Oeil - Les CTFs de Cyrhades</title>
+    <!--Meta Keywords and Description-->
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" title="Favicon" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+    <script src="./assets/js/highlight.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Vérifie si la fenêtre est dans une iframe
+            if (window.self !== window.top) {
+                document.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', (event) => {
+                        const a = event.target.closest('a[href^="http"]');
+                        if (a) {
+                            event.preventDefault();
+                            window.parent.postMessage({
+                                type: "open-external",
+                                url: a.href
+                            }, "*");
+                        }
+                    });
+                });
+            }
+            // Active la coloration syntaxique :
+            if (window.hljs) {
+                hljs.highlightAll();
+            } else {
+                console.error("Highlight.js non chargé !");
+            }
+        });
+    </script>
+</head>
+
+<body>
+
+    <div id="wrapper">
+        <!--Main Content Area-->
+        <main id="content">
+            <!--Ctf-->
+            <section class="ctf scrollto">
+                <article class="row clearfix">
+                    <div class="col-1">
+                        <div class="section-heading">
+                            <h3>Challenge #590</h3>
+                            <h2 class="section-title">Nessie</h2>
+                            <p>
+Un tuo amico quarantenne ha trascorso la sua spensierata giovinezza su un gioco chiamato Nessie. Non è mai riuscito a finirlo nonostante le lunghe ore passate davanti al suo <a href="https://it.wikipedia.org/wiki/Nintendo_Entertainment_System">NES</a>.
+<br /><br />
+Riuscirai a fare meglio di lui e a ottenere la sua eterna riconoscenza?
+<br /><br />
+Il gioco è stato testato con successo sulle ultime versioni di:
+<br /><br />
+- Mesen,
+<br />
+- Nintendulator,
+<br />
+- puNES,
+<br />
+- fceux/fceumm (per una migliore resa visiva, nelle opzioni video l'area di disegno deve essere ingrandita al massimo).
+<br /><br />
+Musica: Neon Starlight - <a href="https://necrophageon.bandcamp.com/">Necrophageon</a> CC BY-SA 3.0
+<br /><br />
+SFX: <a href="https://soundcloud.com/tuitui2a03">Tuï</a>
+                            </p>
+                            <h4>File da analizzare:</h4>
+                            <p>../files/nessie.nes</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="row clearfix">
+                    <div class="col-1">
+                        <div class="section-heading">
+                            <h3>FCSC 2025</h3>
+                            <h2 class="section-title">Hackropole</h2>
+                            <p class="section-subtitle">
+                                Link ufficiale:
+                                <a target="_blank" href="https://hackropole.fr/fr/challenges/reverse/fcsc2025-reverse-nessie/">https://hackropole.fr/fr/challenges/reverse/fcsc2025-reverse-nessie/</a>
+                                <br />
+                                Autori: pva / Neige
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="row clearfix">
+                    <div class="col-1">
+                        <div class="section-heading">
+                            <h3>Apprendimento</h3>
+                            <h2 class="section-title">Documentazione e Video</h2>
+                            <p class="section-subtitle">
+                                Nessuna documentazione per il momento
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="row clearfix">
+                    <div class="col-1">
+                        <div class="section-heading">
+                            <h3>Aiuto</h3>
+                            <h2 class="section-title">Consigli e indizi</h2>
+                            <p class="section-subtitle">
+                                <a target="_blank"
+                                    href="https://discord.com/channels/1175764392307077120/1175764601716092948">Discussione su Discord</a>
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <!--End of Ctf-->
+        </main>
+        <!--End Main Content Area-->
+
+        <a id="scrollUp" href="#wrapper" style="position: fixed; z-index: 1000;"
+            aria-label="Torna in cima" title="Torna all'inizio del sito"></a>
+    </div>
+</body>
+
+</html>
